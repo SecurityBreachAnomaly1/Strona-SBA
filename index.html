@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>SBA - Security Breach Anomaly</title>
+<style>
+body {
+    margin:0;
+    padding:0;
+    font-family:"Times New Roman", serif;
+    background-color:#000;
+    color:#fff;
+    line-height:1.6;
+}
+
+.container {
+    max-width:1000px;
+    margin:0 auto;
+    padding:40px;
+}
+
+h1, h2, h3 {
+    color:#ff0000; /* główne nagłówki czerwone */
+}
+
+.section {
+    margin-bottom:40px;
+}
+
+.classified {
+    background-color:#111;
+    color:#111;
+    padding:5px 10px;
+    border-radius:3px;
+    display:inline-block;
+}
+
+a {
+    color:#00ffff;
+    text-decoration:none;
+}
+a:hover {
+    text-decoration:underline;
+}
+
+ul {
+    margin-left:20px;
+}
+
+.anomaly {
+    font-style:italic;
+    color:#ff6666;
+    margin:10px 0;
+}
+
+.operator-note {
+    background-color:#222;
+    color:#fff;
+    padding:10px;
+    border-left:5px solid #ff0000;
+    margin:10px 0;
+}
+
+/* Nawigacja */
+.nav {
+    margin-bottom:30px;
+}
+.nav a {
+    color:#00ffff;
+    text-decoration:none;
+    font-weight:bold;
+    margin-right:20px;
+}
+.nav a:hover {
+    text-decoration:underline;
+}
+
+/* Galeria */
+.gallery img {
+    width:200px;
+    cursor:pointer;
+}
+#lightbox {
+    display:none; 
+    position:fixed; 
+    top:0; 
+    left:0; 
+    width:100%; 
+    height:100%; 
+    background:rgba(0,0,0,0.9); 
+    justify-content:center; 
+    align-items:center;
+}
+#lightbox img {
+    max-width:90%; 
+    max-height:90%;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+    <!-- Nawigacja -->
+    <div class="nav">
+        <a href="#home">Strona główna</a>
+        <a href="#gallery">Galeria</a>
+        <a href="#contact">Kontakt</a>
+    </div>
+
+    <!-- Strona główna -->
+    <div class="section" id="home">
+        <h1>SBA - Security Breach Anomaly</h1>
+
+        <h2>O organizacji</h2>
+        <p>SBA to tajna jednostka zajmująca się wykrywaniem, monitorowaniem i neutralizowaniem anomalii oraz zdarzeń niestandardowych, które mogą zagrażać bezpieczeństwu infrastruktury lub osób.  
+        Naszym celem jest zapewnienie pełnej ochrony w obszarach krytycznych i szybkie reagowanie na wszelkie zagrożenia.</p>
+
+        <h2>Historia SBA</h2>
+        <p>Jednostka została powołana w 1997 roku w odpowiedzi na rosnącą liczbę zdarzeń anomalnych w strefach przemysłowych i miejskich.  
+        Od tego czasu SBA monitoruje wszystkie zgłoszenia w czasie rzeczywistym, współpracując z lokalnymi jednostkami i operatorami terenowymi.</p>
+
+        <h2>Protokoły operacyjne</h2>
+        <ul>
+            <li>Monitorowanie obszarów wrażliwych za pomocą operatorów i systemów sensorycznych.</li>
+            <li>Rejestrowanie zgłoszeń anomalnych, klasyfikacja według priorytetu.</li>
+            <li>Aktywacja procedur bezpieczeństwa w przypadku wykrycia zagrożeń.</li>
+            <li>Operatorzy raportują wszystkie incydenty w systemie SBA.</li>
+            <li>Niektóre informacje <span class="classified">[ZAMAZANE DLA OPERATORÓW]</span> dostępne są tylko dla wyższych szczebli.</li>
+        </ul>
+
+        <h2>Anomalie SBA - klasyfikacja i opis</h2>
+        <p class="anomaly">SBA-001: Nietypowa emisja elektromagnetyczna w strefie przemysłowej – zagrożenie dla sieci energetycznej.</p>
+        <p class="anomaly">SBA-002: Niezidentyfikowany obiekt poruszający się nieregularnie nad obszarem miejskim.</p>
+        <p class="anomaly">SBA-003: Nagłe wahania pola magnetycznego w sektorze technologicznym.</p>
+        <p class="anomaly">SBA-004: <span class="classified">[ZAMAZANE DLA OPERATORÓW]</span></p>
+        <p class="anomaly">SBA-005: Źródło promieniowania w pobliżu stacji kolejowej – ryzyko dla personelu.</p>
+        <p class="anomaly">SBA-006: Anomalie termiczne w rejonie magazynów chemicznych.</p>
+        <p class="anomaly">SBA-007: Nieznane sygnały dronów autonomicznych.</p>
+        <p class="anomaly">SBA-008: <span class="classified">[ZAMAZANE DLA OPERATORÓW]</span></p>
+        <p class="anomaly">SBA-009: Nieprawidłowości w sieciach energetycznych.</p>
+        <p class="anomaly">SBA-010: Obserwacje anomalii w sektorze leśnym.</p>
+
+        <h2>Zneutralizowane anomalie</h2>
+        <ul>
+            <li>SBA-001: Emisja elektromagnetyczna zneutralizowana w Krakowie.</li>
+            <li>SBA-002: Zabezpieczono niezidentyfikowany obiekt w Miechowie.</li>
+            <li>SBA-003: Wahania pola magnetycznego ustabilizowano.</li>
+            <li>SBA-005: Źródło promieniowania odizolowane.</li>
+            <li>SBA-006: Anomalie termiczne w magazynach chemicznych zneutralizowane.</li>
+        </ul>
+
+        <h2>Instrukcje dla operatorów</h2>
+        <div class="operator-note">
+            <strong>Uwaga:</strong> Wszystkie zgłoszenia należy przyjmować wyłącznie po weryfikacji lokalizacji. Nieuprawnione ujawnienie informacji jest zabronione.
+        </div>
+        <ul>
+            <li>Utrzymuj stałą łączność z centrum dowodzenia.</li>
+            <li>Dokumentuj wszystkie obserwacje i zgłoszenia.</li>
+            <li>Niektóre informacje <span class="classified">[ZAMAZANE DLA OPERATORÓW]</span> tylko dla wyższych szczebli.</li>
+            <li>Raportuj nieautoryzowany dostęp do danych.</li>
+            <li>Przestrzegaj procedur bezpieczeństwa urządzeń terenowych.</li>
+        </ul>
+
+        <h2>Bezpieczeństwo i protokoły awaryjne</h2>
+        <ul>
+            <li>Procedury ewakuacyjne przy wykryciu zagrożenia anomalnego.</li>
+            <li>Izolacja stref zagrożonych i ograniczenie dostępu.</li>
+            <li>Współpraca z jednostkami ratunkowymi.</li>
+            <li>Codzienna aktualizacja systemów zabezpieczeń.</li>
+            <li>Logowanie wszystkich działań operatorów.</li>
+        </ul>
+    </div>
+
+    <!-- Galeria -->
+    <div class="section" id="gallery">
+        <h2>Galeria operacji</h2>
+        <p>Przykładowe zdjęcia z naszych działań i symulacji. Kliknij, aby powiększyć.</p>
+        <div class="gallery" style="display:flex; flex-wrap:wrap; gap:10px;">
+            <img src="images/operacja1.jpg" alt="Operacja 1" onclick="openImage(this.src)">
+            <img src="images/operacja2.jpg" alt="Operacja 2" onclick="openImage(this.src)">
+            <img src="images/operacja3.jpg" alt="Operacja 3" onclick="openImage(this.src)">
+            <!-- Dodawaj kolejne zdjęcia -->
+        </div>
+    </div>
+
+    <!-- Kontakt -->
+    <div class="section" id="contact">
+        <h2>Dołącz do SBA / Kontakt</h2>
+        <p>Chcesz dołączyć do jednostki? Skontaktuj się: <a href="mailto:securitybreachanomaly@op.pl">securitybreachanomaly@op.pl</a></p>
+        <p>W mailu podaj swoje imię, doświadczenie oraz krótkie uzasadnienie chęci dołączenia.</p>
+
+        <h2>Disclaimer</h2>
+        <p style="color:#cccccc; font-style:italic;">
+            Strona i wszystkie informacje są fikcyjne i służą wyłącznie celom symulacyjnym i rozrywkowym.  
+            Nie stanowią rzeczywistych działań operacyjnych. Każde podobieństwo do rzeczywistych zdarzeń jest przypadkowe.
+        </p>
+    </div>
+
+</div>
+
+<!-- Powiększenie zdjęcia -->
+<div id="lightbox" onclick="this.style.display='none'">
+    <img id="lightbox-img" src="">
+</div>
+
+<script>
+function openImage(src) {
+    const lightbox = document.getElementById('lightbox');
+    const img = document.getElementById('lightbox-img');
+    img.src = src;
+    lightbox.style.display = 'flex';
+}
+</script>
+</body>
+</html>
